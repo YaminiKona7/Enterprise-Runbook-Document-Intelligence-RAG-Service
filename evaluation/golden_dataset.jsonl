@@ -1,0 +1,2 @@
+{"question":"How can an on-call engineer check whether a service is healthy?","reference":"Check the service health endpoint and inspect its health status."}
+{"question":"What should an operator review after a failed deployment?","reference":"Review the deployment logs and the service runbook before retrying or rolling back."}

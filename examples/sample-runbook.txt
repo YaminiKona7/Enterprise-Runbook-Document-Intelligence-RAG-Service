@@ -1,0 +1,23 @@
+Fictional Example Service Runbook
+
+Health checks
+-------------
+The Example Ledger API exposes GET /health. A healthy service returns HTTP 200
+with status "ok". If the health endpoint fails, check whether the API process is
+running and inspect the latest application logs.
+
+Failed deployments
+------------------
+After a deployment fails, review the deployment job logs and the application
+startup logs. Confirm that the configured environment variables are present.
+Do not repeatedly retry a failed deployment without reviewing its first error.
+If the previous release was healthy and rollback is approved, restore the last
+known-good release using the deployment system's rollback procedure.
+
+Service restart
+---------------
+Before restarting the API, check the incident channel for an active change or
+maintenance window. Restart one instance at a time and verify GET /health after
+each restart. Record the time and observed result in the incident notes.
+
+This runbook is fictional training material and does not describe a real service.
